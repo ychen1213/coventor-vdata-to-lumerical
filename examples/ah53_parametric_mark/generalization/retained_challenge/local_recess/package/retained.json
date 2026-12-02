@@ -1,0 +1,128 @@
+{
+  "kind": "retained_contours",
+  "source_file": "D:\\CoventorProjects\\AH53_RCWA_Multifilm_Study\\process_films\\native40_local15_30\\AH53_films.vdata",
+  "source_sha256": "a9cd99241bcca8ed64ea5c3c7ef1b0f6ea5307d962e74422fd449f7b8cd7ad2d",
+  "materials": [
+    {
+      "id": 2,
+      "name": "/Silicon/Si_Xtal",
+      "color_rgb": [
+        108,
+        153,
+        190
+      ],
+      "type": "Dielectric",
+      "implicit": false,
+      "role": "silicon"
+    },
+    {
+      "id": 3,
+      "name": "/Nitrides/Si3N4_LPCVD",
+      "color_rgb": [
+        0,
+        128,
+        0
+      ],
+      "type": "Dielectric",
+      "implicit": false,
+      "role": "nitride"
+    },
+    {
+      "id": 4,
+      "name": "/Oxides/SiO2_TEOS",
+      "color_rgb": [
+        33,
+        207,
+        255
+      ],
+      "type": "Dielectric",
+      "implicit": false,
+      "role": "oxide"
+    },
+    {
+      "id": 255,
+      "name": "Air",
+      "color_rgb": [
+        255,
+        255,
+        255
+      ],
+      "type": "implicit air",
+      "implicit": true,
+      "role": "air"
+    }
+  ],
+  "roles": [
+    "air",
+    "nitride",
+    "oxide",
+    "silicon"
+  ],
+  "layer_channels": [
+    0,
+    1,
+    2
+  ],
+  "bounds_xy_um": [
+    16.0,
+    32.0,
+    -14.0,
+    14.0
+  ],
+  "zextent_um": [
+    -0.5,
+    0.6900000000000002
+  ],
+  "interfaces_um": [
+    -0.36,
+    0.19,
+    0.2,
+    0.21,
+    0.22,
+    0.23,
+    0.24,
+    0.25,
+    0.26,
+    0.27,
+    0.28,
+    0.29,
+    0.3,
+    0.31,
+    0.32,
+    0.33,
+    0.34,
+    0.35,
+    0.36,
+    0.37,
+    0.38,
+    0.39,
+    0.4,
+    0.41,
+    0.42,
+    0.43,
+    0.44,
+    0.45,
+    0.46,
+    0.47,
+    0.48,
+    0.49,
+    0.5,
+    0.51,
+    0.52,
+    0.53,
+    0.54,
+    0.55,
+    0.56,
+    0.57,
+    0.63
+  ],
+  "feature_um": [
+    0.19000000000000006,
+    0.5700000000000001
+  ],
+  "reference_step_nm": 10.0,
+  "pitch_nm": 10.0,
+  "sections_sha256": "0faf0beef933f888fbe565913a753db08a7f41d2f0bd6ac0d4ef2457453165d5",
+  "file_bytes": 8390304,
+  "section_rules": "linear Z interpolation of native cumulative occupancy, XY contour >0.5"
+}

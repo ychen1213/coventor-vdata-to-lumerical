@@ -1,0 +1,74 @@
+[
+  {
+    "case": "strong20",
+    "tolerance_nm": 0.5,
+    "rows": [
+      {
+        "pol": "s",
+        "native_plus_magnitude": 0.10581044355311614,
+        "native_minus_magnitude": 0.10169621755939917,
+        "plus_change_magnitude": 2.781315511594363e-06,
+        "minus_change_magnitude": 3.5243849549021375e-06,
+        "pair_phase_change_mrad": 0.02265160394712964,
+        "phase_to_position_nm_per_rad": 254.64790894703253
+      },
+      {
+        "pol": "p",
+        "native_plus_magnitude": 0.10750716647844606,
+        "native_minus_magnitude": 0.10315252017518421,
+        "plus_change_magnitude": 2.755590178542792e-06,
+        "minus_change_magnitude": 3.45678116413165e-06,
+        "pair_phase_change_mrad": 0.0227974013935103,
+        "phase_to_position_nm_per_rad": 254.64790894703253
+      }
+    ]
+  },
+  {
+    "case": "finish025_10",
+    "tolerance_nm": 0.5,
+    "rows": [
+      {
+        "pol": "s",
+        "native_plus_magnitude": 0.11745009491104563,
+        "native_minus_magnitude": 0.10641743649590474,
+        "plus_change_magnitude": 8.64748567882068e-06,
+        "minus_change_magnitude": 1.1855410796456148e-05,
+        "pair_phase_change_mrad": -0.10069515854113874,
+        "phase_to_position_nm_per_rad": 254.64790894703253
+      },
+      {
+        "pol": "p",
+        "native_plus_magnitude": 0.11912145275195608,
+        "native_minus_magnitude": 0.10773700557311629,
+        "plus_change_magnitude": 8.411797220840837e-06,
+        "minus_change_magnitude": 1.1813155025423387e-05,
+        "pair_phase_change_mrad": -0.09902586179527346,
+        "phase_to_position_nm_per_rad": 254.64790894703253
+      }
+    ]
+  },
+  {
+    "case": "conformal10",
+    "tolerance_nm": 0.5,
+    "rows": [
+      {
+        "pol": "s",
+        "native_plus_magnitude": 0.04694149183678575,
+        "native_minus_magnitude": 0.04064367242100261,
+        "plus_change_magnitude": 1.5038928626711e-05,
+        "minus_change_magnitude": 6.181683013356049e-05,
+        "pair_phase_change_mrad": 1.121749966948848,
+        "phase_to_position_nm_per_rad": 254.64790894703253
+      },
+      {
+        "pol": "p",
+        "native_plus_magnitude": 0.04792430325539183,
+        "native_minus_magnitude": 0.04137852459693066,
+        "plus_change_magnitude": 1.5360625081729167e-05,
+        "minus_change_magnitude": 6.206973000068665e-05,
+        "pair_phase_change_mrad": 1.1069601050409696,
+        "phase_to_position_nm_per_rad": 254.64790894703253
+      }
+    ]
+  }
+]

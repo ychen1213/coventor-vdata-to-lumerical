@@ -1,0 +1,43 @@
+{
+  "case": "rough20",
+  "stage": "after",
+  "source": "D:\\CoventorProjects\\AH53_Si_300nm_Nonideal\\AH53_Si_300nm_Nonideal.vdata",
+  "description": "Coventor nonideal taper/loading/trim, PR RMS input 60 nm, 20 nm",
+  "vdata_bytes": 2012729,
+  "provenance": "Coventor export",
+  "mode": "quick",
+  "status": "failed",
+  "implementation_sha256": {
+    "mark_model.py": "b5466e65428efb336dc25a1d05aa32586ed8bf762a1aec9564eb4b895674a567",
+    "silicon.py": "05af0e080098cda356b21c5667319c06ca6b3771230f78dcd7b2c9343f829f6c",
+    "films.py": "ce1965fcc3d8d18dac076de27b48d4e42f108ec24cbe78021d9b5969d123a3d8",
+    "validation.py": "12b08b7012bc6c8d2e12a4323ccb34e7806460bf5908a0bac0990fd7f1fcc290"
+  },
+  "source_sha256": "66da134572910aa2bcf704399ad6d2fd7cdf87154154a7c8196f214609b13292",
+  "voxel_nm": 20.0,
+  "dimensions_xyz": [
+    800,
+    1400,
+    50
+  ],
+  "origin_um": [
+    16.0,
+    -14.0,
+    -0.5
+  ],
+  "material_names": [
+    "/Silicon/Si_Xtal",
+    "/Void",
+    "Air"
+  ],
+  "package_file": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\geometry_matrix\\after\\rough20\\model\\model.json",
+  "package_bytes": 27542,
+  "fit_wall_s": 5.036149400053546,
+  "fit_silicon_path": null,
+  "fit_film_path": null,
+  "bar_count": 3,
+  "failed_step": "geometry",
+  "error_type": "ValueError",
+  "error": "Self-intersecting stripe at Z=210.000 nm",
+  "elapsed_s": 6.760261400020681
+}

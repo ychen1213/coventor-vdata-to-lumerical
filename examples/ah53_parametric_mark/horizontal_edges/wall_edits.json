@@ -1,0 +1,180 @@
+{
+  "strong": [
+    {
+      "z_nm": 240,
+      "unchanged_half": true,
+      "unchanged_width": true,
+      "unchanged_film_channels": true
+    },
+    {
+      "z_nm": 300,
+      "unchanged_half": false,
+      "unchanged_width": false,
+      "unchanged_film_channels": true,
+      "native_short_rms_nm": [
+        11.552775250804997,
+        12.387592982643246,
+        15.777087592187458,
+        12.354393477741505,
+        13.276942783496496,
+        11.777658195661946
+      ],
+      "edited_short_rms_nm": [
+        9.164068775836553,
+        9.851406102222144,
+        12.317551698403586,
+        9.583189111155715,
+        10.143670757009403,
+        9.36594787329136
+      ],
+      "applied_target_p95_nm": 0.0,
+      "measured_width_delta_median_nm": 9.99999999999801,
+      "measured_width_delta_p95_abs_error_nm": 1.9895196601282805e-12
+    },
+    {
+      "z_nm": 350,
+      "unchanged_half": false,
+      "unchanged_width": false,
+      "unchanged_film_channels": true,
+      "native_short_rms_nm": [
+        11.389321952609873,
+        12.25173945068575,
+        15.674180824919274,
+        12.210703187141675,
+        13.156803287663896,
+        11.77019708216788
+      ],
+      "edited_short_rms_nm": [
+        9.124917977687835,
+        9.79738000799234,
+        12.311864053623534,
+        9.521265058332283,
+        10.10155665361675,
+        9.370483065686052
+      ],
+      "applied_target_p95_nm": 0.0,
+      "measured_width_delta_median_nm": 9.99999999999801,
+      "measured_width_delta_p95_abs_error_nm": 1.9895196601282805e-12
+    },
+    {
+      "z_nm": 420,
+      "unchanged_half": false,
+      "unchanged_width": false,
+      "unchanged_film_channels": true,
+      "native_short_rms_nm": [
+        11.385527814291134,
+        12.242238889793095,
+        15.539171299028661,
+        12.129147091294367,
+        13.112411357935986,
+        11.770809611432375
+      ],
+      "edited_short_rms_nm": [
+        9.115913722839476,
+        9.798521116841261,
+        12.229018629498258,
+        9.502162611923712,
+        10.075568559048305,
+        9.362795911075258
+      ],
+      "applied_target_p95_nm": 0.0,
+      "measured_width_delta_median_nm": 9.99999999999801,
+      "measured_width_delta_p95_abs_error_nm": 1.9895196601282805e-12
+    },
+    {
+      "z_nm": 490,
+      "unchanged_half": true,
+      "unchanged_width": true,
+      "unchanged_film_channels": true
+    }
+  ],
+  "planar": [
+    {
+      "z_nm": 240,
+      "unchanged_half": true,
+      "unchanged_width": true,
+      "unchanged_film_channels": true
+    },
+    {
+      "z_nm": 300,
+      "unchanged_half": false,
+      "unchanged_width": false,
+      "unchanged_film_channels": true,
+      "native_short_rms_nm": [
+        0.18935454700063173,
+        0.31137010508268026,
+        0.31800855513543735,
+        0.24972784353020494,
+        0.2952407388501156,
+        0.19057448955053286
+      ],
+      "edited_short_rms_nm": [
+        0.11136419225416908,
+        0.17829306321571353,
+        0.18601010967978113,
+        0.14110864278447485,
+        0.1758308068769205,
+        0.11671086375440773
+      ],
+      "applied_target_p95_nm": 1.601138119866617e-05,
+      "measured_width_delta_median_nm": 9.99999999999801,
+      "measured_width_delta_p95_abs_error_nm": 1.9895196601282805e-12
+    },
+    {
+      "z_nm": 350,
+      "unchanged_half": false,
+      "unchanged_width": false,
+      "unchanged_film_channels": true,
+      "native_short_rms_nm": [
+        0.1499520593170396,
+        0.2595732516514073,
+        0.17432630261799045,
+        0.18315915001740227,
+        0.20986425333082306,
+        0.2370164151442298
+      ],
+      "edited_short_rms_nm": [
+        0.094048299570573,
+        0.1535520482563626,
+        0.10540328144634924,
+        0.10801377973201291,
+        0.12124321057460546,
+        0.1451390343918899
+      ],
+      "applied_target_p95_nm": 2.5900187239358257e-05,
+      "measured_width_delta_median_nm": 9.99999999999801,
+      "measured_width_delta_p95_abs_error_nm": 1.9895196601282805e-12
+    },
+    {
+      "z_nm": 420,
+      "unchanged_half": false,
+      "unchanged_width": false,
+      "unchanged_film_channels": true,
+      "native_short_rms_nm": [
+        0.08765161526549521,
+        0.2563498955535449,
+        0.1297992913802888,
+        0.20257678135134083,
+        0.11947703450100475,
+        0.28344807679877193
+      ],
+      "edited_short_rms_nm": [
+        0.05474638550114471,
+        0.15156864799211198,
+        0.07938028200700431,
+        0.12639972446160985,
+        0.06936330687481472,
+        0.17287707516826778
+      ],
+      "applied_target_p95_nm": 2.4504399043223616e-05,
+      "measured_width_delta_median_nm": 9.99999999999801,
+      "measured_width_delta_p95_abs_error_nm": 1.9895196601282805e-12
+    },
+    {
+      "z_nm": 490,
+      "unchanged_half": false,
+      "unchanged_width": false,
+      "unchanged_film_channels": true
+    }
+  ]
+}

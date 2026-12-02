@@ -1,0 +1,29 @@
+{
+  "reference": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\finish025_10\\original\\runs\\s34_k217_x256_y448\\native\\report.json",
+  "candidate": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\finish025_10\\before\\geometry\\runs\\s60_k217_x256_y448\\parametric\\report.json",
+  "z_interfaces": 34,
+  "K": 217,
+  "rows": [
+    {
+      "pol": "s",
+      "actual_position_nm": 3.060840929886271,
+      "geometry_translation_nm": 0.0,
+      "expected_position_nm": -0.0,
+      "position_error_nm": 3.060840929886271,
+      "curve_error_pct": 0.4880236873078943,
+      "reflectance_difference_pp": 0.016354590610179187,
+      "max_delta_S": 0.0014774480774105703
+    },
+    {
+      "pol": "p",
+      "actual_position_nm": 3.033696259302362,
+      "geometry_translation_nm": 0.0,
+      "expected_position_nm": -0.0,
+      "position_error_nm": 3.033696259302362,
+      "curve_error_pct": 0.49648310488031205,
+      "reflectance_difference_pp": 0.015319084343090594,
+      "max_delta_S": 0.0014847228514326594
+    }
+  ],
+  "passes": false
+}

@@ -8,6 +8,8 @@
 
 可选示例演示如何对 AH53 的六条长侧壁逐高度拉直、局部减面并导出到 Lumerical。详见[侧壁拉直与局部减面](examples/ah53_sidewall_straightening/README.md)。
 
+**AH53 三维参数化与水平截面优化（2026-12-02）**收录了按高度提取原始轮廓、调整侧壁形貌、简化多材料截面和配对 RCWA 验证的代码及报告。完整 ZIP 包含模型、原始试验 VDATA、Lumerical 工程和结果。详见[下载与复跑说明](examples/ah53_parametric_mark/DOWNLOAD.md)和[公开 Release](https://github.com/ychen1213/coventor-vdata-to-lumerical/releases/tag/ah53-parametric-2026-12-02)。
+
 ## 先安装，再完成第一次转换
 
 以下命令在 Windows PowerShell 中执行。已验证环境为普通 **CPython 3.12**；项目声明支持 Python 3.10+，其他版本和系统仍取决于开源依赖的可用性。没有安装 Coventor 或 Lumerical，也可以完成这里的转换。

@@ -1,0 +1,11 @@
+﻿parameter,value,polarization,baseline_difference_position_nm,baseline_difference_curve_peak_pp,reflectance_percent,inner_s,source_report
+baseline,0.0,s,0.0,0.0,34.342202685709765,175.2794722,D:\CoventorProjects\AH53_Parametric_Mark\validation\combined_budget512_z60_k217\varied\runs\s60_k217_x256_y448\parametric\report.json
+baseline,0.0,p,0.0,0.0,34.282913848698584,175.2794722,D:\CoventorProjects\AH53_Parametric_Mark\validation\combined_budget512_z60_k217\varied\runs\s60_k217_x256_y448\parametric\report.json
+ler_scale,0.0,s,-0.21139907814415,0.003067896305863904,34.34347436872228,156.4512532,D:\CoventorProjects\AH53_Parametric_Mark\sweeps\ler_scale_0\runs\s60_k217_x256_y448\parametric\report.json
+ler_scale,0.0,p,-0.22152798484653813,0.003185589784455989,34.28419647668734,156.4512532,D:\CoventorProjects\AH53_Parametric_Mark\sweeps\ler_scale_0\runs\s60_k217_x256_y448\parametric\report.json
+ler_scale,0.5,s,-0.10614862961243833,0.0015199293879664122,34.34300629716972,176.9793367,D:\CoventorProjects\AH53_Parametric_Mark\sweeps\ler_scale_0.5\runs\s60_k217_x256_y448\parametric\report.json
+ler_scale,0.5,p,-0.11121472764083608,0.0015794620033329765,34.283723032701914,176.9793367,D:\CoventorProjects\AH53_Parametric_Mark\sweeps\ler_scale_0.5\runs\s60_k217_x256_y448\parametric\report.json
+nitride_offset_nm,-5.0,s,-0.5292231845701445,0.13876234767839085,33.86598131799036,178.2144749,D:\CoventorProjects\AH53_Parametric_Mark\sweeps\nitride_offset_nm_-5\runs\s60_k217_x256_y448\parametric\report.json
+nitride_offset_nm,-5.0,p,-0.5374887362340104,0.13513262301519738,33.82214835076443,178.2144749,D:\CoventorProjects\AH53_Parametric_Mark\sweeps\nitride_offset_nm_-5\runs\s60_k217_x256_y448\parametric\report.json
+nitride_offset_nm,5.0,s,0.3436959975222335,0.23973042649556853,34.790915766606076,175.3747783,D:\CoventorProjects\AH53_Parametric_Mark\sweeps\nitride_offset_nm_5\runs\s60_k217_x256_y448\parametric\report.json
+nitride_offset_nm,5.0,p,0.3629144010992977,0.22833056107519484,34.71161215215268,175.3747783,D:\CoventorProjects\AH53_Parametric_Mark\sweeps\nitride_offset_nm_5\runs\s60_k217_x256_y448\parametric\report.json

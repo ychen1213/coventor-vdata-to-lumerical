@@ -1,0 +1,157 @@
+{
+  "source": "analytic test fixture on independent native-like 10-nm / 128-step volumes; excluded from the native source counts",
+  "out": {
+    "1": {
+      "basis": [
+        3,
+        3
+      ],
+      "selected": [
+        {
+          "order_xy": [
+            1,
+            1
+          ],
+          "worst_heldout_rms_nm": 1.2740986165428516
+        },
+        {
+          "order_xy": [
+            2,
+            2
+          ],
+          "worst_heldout_rms_nm": 1.2740987095754812
+        },
+        {
+          "order_xy": [
+            3,
+            3
+          ],
+          "worst_heldout_rms_nm": 0.021971463329674562,
+          "worst_full_grid_rms_nm": 0.021903889773694837
+        }
+      ],
+      "independent_y_holdout": {
+        "oxide_top": {
+          "points": 704,
+          "mean_signed_nm": -1.06419923378615e-13,
+          "rms_nm": 0.021971463329674562,
+          "p95_abs_nm": 0.03691737335332164,
+          "max_abs_nm": 0.03873281891105762
+        },
+        "nitride_top": {
+          "points": 704,
+          "mean_signed_nm": -1.06419923378615e-13,
+          "rms_nm": 0.021971463329674562,
+          "p95_abs_nm": 0.03691737335332164,
+          "max_abs_nm": 0.03873281891105762
+        },
+        "nitride_thickness": {
+          "points": 704,
+          "mean_signed_nm": 0.0,
+          "rms_nm": 0.0,
+          "p95_abs_nm": 0.0,
+          "max_abs_nm": 0.0
+        }
+      },
+      "all_grid_fit": {
+        "oxide_top": {
+          "points": 5120,
+          "mean_signed_nm": -3.199914291873718e-13,
+          "rms_nm": 0.021903889773694837,
+          "p95_abs_nm": 0.036404935412687314,
+          "max_abs_nm": 0.037953131135637364
+        },
+        "nitride_thickness": {
+          "points": 5120,
+          "mean_signed_nm": 0.0,
+          "rms_nm": 0.0,
+          "p95_abs_nm": 0.0,
+          "max_abs_nm": 0.0
+        },
+        "nitride_top": {
+          "points": 5120,
+          "mean_signed_nm": -3.199914291873718e-13,
+          "rms_nm": 0.021903889773694837,
+          "p95_abs_nm": 0.036404935412687314,
+          "max_abs_nm": 0.037953131135637364
+        }
+      }
+    },
+    "2": {
+      "basis": [
+        3,
+        3
+      ],
+      "selected": [
+        {
+          "order_xy": [
+            1,
+            1
+          ],
+          "worst_heldout_rms_nm": 1.7429737945330144
+        },
+        {
+          "order_xy": [
+            2,
+            2
+          ],
+          "worst_heldout_rms_nm": 1.742973103882891
+        },
+        {
+          "order_xy": [
+            3,
+            3
+          ],
+          "worst_heldout_rms_nm": 0.03274391414893123,
+          "worst_full_grid_rms_nm": 0.030983249365382794
+        }
+      ],
+      "independent_y_holdout": {
+        "oxide_top": {
+          "points": 704,
+          "mean_signed_nm": -1.06419923378615e-13,
+          "rms_nm": 0.021971463329674562,
+          "p95_abs_nm": 0.03691737335332164,
+          "max_abs_nm": 0.03873281891105762
+        },
+        "nitride_thickness": {
+          "points": 704,
+          "mean_signed_nm": -2.871440459144155e-15,
+          "rms_nm": 0.03274391414893123,
+          "p95_abs_nm": 0.06157750804986648,
+          "max_abs_nm": 0.07248633719928677
+        },
+        "nitride_top": {
+          "points": 704,
+          "mean_signed_nm": -1.0929136383775916e-13,
+          "rms_nm": 0.022137305161170788,
+          "p95_abs_nm": 0.037706747560034524,
+          "max_abs_nm": 0.041546417919303025
+        }
+      },
+      "all_grid_fit": {
+        "oxide_top": {
+          "points": 5120,
+          "mean_signed_nm": -3.199914291873718e-13,
+          "rms_nm": 0.021903889773694837,
+          "p95_abs_nm": 0.036404935412687314,
+          "max_abs_nm": 0.037953131135637364
+        },
+        "nitride_thickness": {
+          "points": 5120,
+          "mean_signed_nm": -9.432558900623889e-15,
+          "rms_nm": 0.030983249365382794,
+          "p95_abs_nm": 0.061012386655956485,
+          "max_abs_nm": 0.07373062281634812
+        },
+        "nitride_top": {
+          "points": 5120,
+          "mean_signed_nm": -3.2942398808799567e-13,
+          "rms_nm": 0.02311532567949551,
+          "p95_abs_nm": 0.03736468864527501,
+          "max_abs_nm": 0.0403852896105894
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "irregular_synthetic": {
+    "status": "generated",
+    "model": "generalization\\retained_challenge\\irregular_synthetic\\package\\retained.json",
+    "manifest": "generalization\\retained_challenge\\irregular_synthetic\\geometry\\manifest.json",
+    "initial_failure": "RCWA reference needs a solid silicon substrate and a patterned surface",
+    "solid_lower_halfspace": false
+  },
+  "local_recess": {
+    "status": "generated",
+    "manifest": "generalization\\retained_challenge\\local_recess\\geometry\\manifest.json",
+    "model": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\retained_challenge\\local_recess\\package\\retained.json"
+  },
+  "wide_12_stripes": {
+    "status": "generated",
+    "manifest": "generalization\\retained_challenge\\wide_12_stripes\\geometry\\manifest.json",
+    "model": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\retained_challenge\\wide_12_stripes\\package\\retained.json"
+  }
+}

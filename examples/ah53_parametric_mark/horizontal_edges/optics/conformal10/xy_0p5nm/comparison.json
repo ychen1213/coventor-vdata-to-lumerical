@@ -1,0 +1,33 @@
+{
+  "reference": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\conformal10\\original\\runs\\s42_k217_x256_y448\\native\\report.json",
+  "candidate": "D:\\CoventorProjects\\AH53_Parametric_Mark\\horizontal_edges\\optics\\conformal10\\xy_0p5nm\\geometry\\runs\\s42_k217_x256_y448\\horizontal\\report.json",
+  "z_interfaces": 42,
+  "K": 217,
+  "rows": [
+    {
+      "pol": "s",
+      "actual_position_nm": 0.285651283444927,
+      "geometry_translation_nm": 0.0,
+      "expected_position_nm": -0.0,
+      "position_error_nm": 0.285651283444927,
+      "curve_error_pct": 0.14295821849514756,
+      "reflectance_difference_pp": -0.00021084545705138402,
+      "max_delta_S": 6.181683013356049e-05
+    },
+    {
+      "pol": "p",
+      "actual_position_nm": 0.2818850760364704,
+      "geometry_translation_nm": 0.0,
+      "expected_position_nm": -0.0,
+      "position_error_nm": 0.2818850760364704,
+      "curve_error_pct": 0.14029900230170095,
+      "reflectance_difference_pp": -0.00025008969539788706,
+      "max_delta_S": 6.206973000068665e-05
+    }
+  ],
+  "passes": false,
+  "vertices": 64630,
+  "native_vertices": 1479941,
+  "partition_bytes": 662004,
+  "native_partition_bytes": 10296515
+}

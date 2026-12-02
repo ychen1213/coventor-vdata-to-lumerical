@@ -1,0 +1,143 @@
+[
+  {
+    "geometry": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\retained_challenge\\wide_12_stripes\\geometry",
+    "source_sha256": "bd88f271d761446e83275f754d4d200b206db7a2a40c516dce8c85dc514b5aac",
+    "layers": 35,
+    "materials": [
+      "air",
+      "silicon"
+    ],
+    "translation_x_nm": 0.0,
+    "invalid_polygon_rows": 0,
+    "grid_snap_used_for_measurement_um": 1e-10,
+    "max_area_abs_diff_um2": 1.9895196601282805e-12,
+    "max_symmetric_diff_um2": 0.0,
+    "wall_s": 12.03215340001043
+  },
+  {
+    "geometry": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\retained_challenge\\local_recess\\geometry",
+    "source_sha256": "a9cd99241bcca8ed64ea5c3c7ef1b0f6ea5307d962e74422fd449f7b8cd7ad2d",
+    "layers": 41,
+    "materials": [
+      "air",
+      "nitride",
+      "oxide",
+      "silicon"
+    ],
+    "translation_x_nm": 0.0,
+    "invalid_polygon_rows": 0,
+    "grid_snap_used_for_measurement_um": 1e-10,
+    "max_area_abs_diff_um2": 7.361222742474638e-12,
+    "max_symmetric_diff_um2": 0.0,
+    "wall_s": 47.75874560000375
+  },
+  {
+    "geometry": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\retained_challenge\\irregular_synthetic\\geometry",
+    "source_sha256": "f739195fc6a8fb1af20f302a0891121058d0945d1f974b80a7b1ece917345f3d",
+    "layers": 81,
+    "materials": [
+      "air",
+      "silicon"
+    ],
+    "translation_x_nm": 0.0,
+    "invalid_polygon_rows": 0,
+    "grid_snap_used_for_measurement_um": 1e-10,
+    "max_area_abs_diff_um2": 1.5591972157835698e-12,
+    "max_symmetric_diff_um2": 1.2257496477264156e-12,
+    "wall_s": 1.605994600104168
+  },
+  {
+    "geometry": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\strong20\\original",
+    "source_sha256": "66da134572910aa2bcf704399ad6d2fd7cdf87154154a7c8196f214609b13292",
+    "layers": 35,
+    "materials": [
+      "air",
+      "silicon"
+    ],
+    "translation_x_nm": 0.0,
+    "invalid_polygon_rows": 0,
+    "grid_snap_used_for_measurement_um": 1e-10,
+    "max_area_abs_diff_um2": 2.984279490192421e-13,
+    "max_symmetric_diff_um2": 0.0,
+    "wall_s": 15.575172299984843
+  },
+  {
+    "geometry": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\finish025_10\\original",
+    "source_sha256": "025ceaa1cf0dbbf8fabd393b46965e53d76ddf3327e19fd10b8f155cf3db186b",
+    "layers": 34,
+    "materials": [
+      "air",
+      "silicon"
+    ],
+    "translation_x_nm": 0.0,
+    "invalid_polygon_rows": 0,
+    "grid_snap_used_for_measurement_um": 1e-10,
+    "max_area_abs_diff_um2": 2.1316282072803006e-12,
+    "max_symmetric_diff_um2": 0.0,
+    "wall_s": 15.775379900005646
+  },
+  {
+    "geometry": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\conformal10\\original",
+    "source_sha256": "05e1850902d0d2cf24b3d22eab2f38d613986cf11fb3d898b2dc5033d546c90e",
+    "layers": 42,
+    "materials": [
+      "air",
+      "nitride",
+      "oxide",
+      "silicon"
+    ],
+    "translation_x_nm": 0.0,
+    "invalid_polygon_rows": 0,
+    "grid_snap_used_for_measurement_um": 1e-10,
+    "max_area_abs_diff_um2": 3.154809746774845e-12,
+    "max_symmetric_diff_um2": 0.0,
+    "wall_s": 47.00563239993062
+  },
+  {
+    "geometry": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\ideal20\\original",
+    "source_sha256": "735a0510e9a28f9f3e4d44836e324801008b79c35b5e9355b68a876ecbf53c4b",
+    "layers": 35,
+    "materials": [
+      "air",
+      "silicon"
+    ],
+    "translation_x_nm": 0.0,
+    "invalid_polygon_rows": 0,
+    "grid_snap_used_for_measurement_um": 1e-10,
+    "max_area_abs_diff_um2": 2.0747847884194925e-12,
+    "max_symmetric_diff_um2": 0.0,
+    "wall_s": 0.22007329994812608
+  },
+  {
+    "geometry": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\strong20\\x_translation_62p5nm\\geometry",
+    "source_sha256": "66da134572910aa2bcf704399ad6d2fd7cdf87154154a7c8196f214609b13292",
+    "layers": 35,
+    "materials": [
+      "air",
+      "silicon"
+    ],
+    "translation_x_nm": 62.5,
+    "invalid_polygon_rows": 0,
+    "grid_snap_used_for_measurement_um": 1e-10,
+    "max_area_abs_diff_um2": 4.121147867408581e-13,
+    "max_symmetric_diff_um2": 0.0,
+    "wall_s": 15.811070500058122
+  },
+  {
+    "geometry": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\conformal10\\x_translation_62p5nm\\geometry",
+    "source_sha256": "05e1850902d0d2cf24b3d22eab2f38d613986cf11fb3d898b2dc5033d546c90e",
+    "layers": 42,
+    "materials": [
+      "air",
+      "nitride",
+      "oxide",
+      "silicon"
+    ],
+    "translation_x_nm": 62.5,
+    "invalid_polygon_rows": 0,
+    "grid_snap_used_for_measurement_um": 1e-10,
+    "max_area_abs_diff_um2": 3.652189661806915e-12,
+    "max_symmetric_diff_um2": 0.0,
+    "wall_s": 53.55974249995779
+  }
+]

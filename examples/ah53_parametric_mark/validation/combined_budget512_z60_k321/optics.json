@@ -1,0 +1,166 @@
+{
+  "k_actual": 321.0,
+  "wavelength_nm": 532,
+  "retained_nonzero_orders": 320,
+  "positions_compared_at_same_scan_origin": true,
+  "samples": [
+    {
+      "shape": "flat",
+      "polarization": "s",
+      "axial_position_error_nm": 0.8598439356559802,
+      "curve_error_pct": 0.5313129364263859,
+      "curve_error_abs_pp": 0.049428572546974386,
+      "reflectance_error_pp": 0.14296976817465556,
+      "axis_max_abs_complex_error": 0.001500953593596826
+    },
+    {
+      "shape": "varied",
+      "polarization": "s",
+      "axial_position_error_nm": 0.8633806117991553,
+      "curve_error_pct": 0.5315814030210395,
+      "curve_error_abs_pp": 0.04943949447443474,
+      "reflectance_error_pp": 0.14261351308268444,
+      "axis_max_abs_complex_error": 0.0015039188238414676
+    },
+    {
+      "shape": "flat",
+      "polarization": "p",
+      "axial_position_error_nm": 0.8689029026446708,
+      "curve_error_pct": 0.5364388947714194,
+      "curve_error_abs_pp": 0.04983251360714119,
+      "reflectance_error_pp": 0.14320904862031858,
+      "axis_max_abs_complex_error": 0.0015054612014874962
+    },
+    {
+      "shape": "varied",
+      "polarization": "p",
+      "axial_position_error_nm": 0.8737105494307936,
+      "curve_error_pct": 0.5367616074905156,
+      "curve_error_abs_pp": 0.04984929312412331,
+      "reflectance_error_pp": 0.1428422719975564,
+      "axis_max_abs_complex_error": 0.001508356831754127
+    }
+  ],
+  "film_effect": [
+    {
+      "polarization": "s",
+      "native_position_nm": -0.744889975398567,
+      "fitted_position_nm": -0.7413532992553796,
+      "axial_position_error_nm": 0.003536676143198747,
+      "curve_error_pct": 1.8875644069234636,
+      "curve_error_abs_pp": 0.0004479013105976315,
+      "native_reflectance_effect_pp": 0.009701750527180142,
+      "fitted_reflectance_effect_pp": 0.009345495435209017
+    },
+    {
+      "polarization": "p",
+      "native_position_nm": -0.7726510587901819,
+      "fitted_position_nm": -0.7678434120040556,
+      "axial_position_error_nm": 0.004807646786161968,
+      "curve_error_pct": 1.8490589594123723,
+      "curve_error_abs_pp": 0.00044119885946672377,
+      "native_reflectance_effect_pp": 0.01064365199314743,
+      "fitted_reflectance_effect_pp": 0.010276875370385241
+    }
+  ],
+  "position_limit_nm": 0.1,
+  "curve_limit_pct": 1.0,
+  "pass_sample": false,
+  "pass_film_effect": false,
+  "order_data": [
+    {
+      "polarization": "s",
+      "n": -5,
+      "m": 0,
+      "native_flat": [
+        0.004041684965161168,
+        0.10377062011543836
+      ],
+      "native_varied": [
+        0.004321077961417353,
+        0.10341391634392405
+      ],
+      "fitted_flat": [
+        0.0048435177431735595,
+        0.10503944866423294
+      ],
+      "fitted_varied": [
+        0.00512634882860986,
+        0.10468407801046722
+      ],
+      "film_effect_complex_error": 3.6875005277347458e-06
+    },
+    {
+      "polarization": "s",
+      "n": 5,
+      "m": 0,
+      "native_flat": [
+        0.021395737144993533,
+        -0.1079635516941476
+      ],
+      "native_varied": [
+        0.020811522473498992,
+        -0.10828076395589091
+      ],
+      "fitted_flat": [
+        0.021100654278861583,
+        -0.10862254522691792
+      ],
+      "fitted_varied": [
+        0.020509622391804504,
+        -0.10892994330327334
+      ],
+      "film_effect_complex_error": 1.194958839683835e-05
+    },
+    {
+      "polarization": "p",
+      "n": -5,
+      "m": 0,
+      "native_flat": [
+        -0.00347692709413439,
+        -0.10323354442818777
+      ],
+      "native_varied": [
+        -0.003746539144506468,
+        -0.10287966179344747
+      ],
+      "fitted_flat": [
+        -0.004263995015595726,
+        -0.10451687506219863
+      ],
+      "fitted_varied": [
+        -0.00453727410062155,
+        -0.10416413778040753
+      ],
+      "film_effect_complex_error": 3.841741340854347e-06
+    },
+    {
+      "polarization": "p",
+      "n": 5,
+      "m": 0,
+      "native_flat": [
+        -0.021831370443174142,
+        0.1075343623531634
+      ],
+      "native_varied": [
+        -0.02124935948029778,
+        0.10785407727010893
+      ],
+      "fitted_flat": [
+        -0.0215514001314887,
+        0.10820427900975563
+      ],
+      "fitted_varied": [
+        -0.02096263414126522,
+        0.10851403594671924
+      ],
+      "film_effect_complex_error": 1.2032944767621682e-05
+    }
+  ],
+  "native_reports": [
+    "D:\\CoventorProjects\\AH53_Parametric_Mark\\native_higher\\s60_k321_x256_y448\\flat_60\\report.json",
+    "D:\\CoventorProjects\\AH53_Parametric_Mark\\native_higher\\s60_k321_x256_y448\\adaptive_60\\report.json",
+    "D:\\CoventorProjects\\AH53_Parametric_Mark\\validation\\combined_budget512_z60_k321\\flat\\runs\\s60_k321_x256_y448\\parametric\\report.json",
+    "D:\\CoventorProjects\\AH53_Parametric_Mark\\validation\\combined_budget512_z60_k321\\varied\\runs\\s60_k321_x256_y448\\parametric\\report.json"
+  ]
+}

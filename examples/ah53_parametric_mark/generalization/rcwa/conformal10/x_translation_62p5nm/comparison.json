@@ -1,0 +1,29 @@
+{
+  "reference": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\conformal10\\original\\runs\\s42_k217_x256_y448\\native\\report.json",
+  "candidate": "D:\\CoventorProjects\\AH53_Parametric_Mark\\generalization\\rcwa\\conformal10\\x_translation_62p5nm\\geometry\\runs\\s42_k217_x256_y448\\retained\\report.json",
+  "z_interfaces": 42,
+  "K": 217,
+  "rows": [
+    {
+      "pol": "s",
+      "actual_position_nm": -62.49850475035962,
+      "geometry_translation_nm": 62.5,
+      "expected_position_nm": -62.5,
+      "position_error_nm": 0.0014952496403779492,
+      "curve_error_pct": 0.004171791360027412,
+      "reflectance_difference_pp": 1.5013725737644812e-05,
+      "max_delta_S": 0.005757687502310502
+    },
+    {
+      "pol": "p",
+      "actual_position_nm": -62.49851289720408,
+      "geometry_translation_nm": 62.5,
+      "expected_position_nm": -62.5,
+      "position_error_nm": 0.0014871027959202365,
+      "curve_error_pct": 0.004048261375736079,
+      "reflectance_difference_pp": 1.4898636242419161e-05,
+      "max_delta_S": 0.0058782052140131345
+    }
+  ],
+  "passes": true
+}
